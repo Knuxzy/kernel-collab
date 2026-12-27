@@ -1,2 +1,5 @@
 # kernel-collab
-Private KnuxOS–fihOS collaboration; Phase 0 documentation and integration feasibility only.
+
+KnuxOS–fihOS collaboration. Public Phase 0 documentation and integration feasibility only; neither original kernel is included.
+
+See [Phase 0 proposal](docs/PHASE-0.md).
