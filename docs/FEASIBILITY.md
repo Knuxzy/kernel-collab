@@ -1,6 +1,6 @@
 # Phase 0 feasibility decision register
 
-**Status: proposed, not a decision.** The [public charter](PHASE-0.md) authorizes planning only. No combined implementation or test result exists.
+**Status: feasibility planning; no shared-core go decision.** The [public charter](PHASE-0.md) authorizes planning only. No combined implementation or test result exists.
 
 ## Candidate models
 
@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | D1. Baseline maturity | Each side identifies exact, separately permitted documentation revisions, evidence tier and claim limits; independently review that evidence within authorized scope. | OPEN; underlying baseline evidence unavailable for independent review: BLOCKED; combined candidate NOT RUN | Do not compare unverified capabilities as equivalent. Mark unavailable evidence BLOCKED, absent tests NOT RUN. |
 | D2. Provenance and reuse | Each proposed contribution has identified ownership, exact permitted file/revision and applicable license/reuse terms; both owners agree prospective project rights. | OPEN; conditional prospective preference for Apache-2.0 for future freshly authored joint code only | No license grant, source import or reuse until rights are verified and approved. |
-| D3. Governance and release responsibility | Identify accountable interface maintainers, distinct reviewers, change approval and disagreement resolution; preserve each original distribution's release authority. | OPEN | Do not begin shared implementation until both owners accept accountable stewardship and review rules. |
+| D3. Governance and release responsibility | Identify accountable interface maintainers, distinct reviewers, change approval and disagreement resolution; preserve each original distribution's release authority. | OPEN for implementation and release authority; joint technical stewardship designation agreed | Do not begin shared implementation until all remaining stewardship, scope, rights and evidence prerequisites are approved. |
 | D4. Candidate scope and decision criteria | Both owners agree a documented maintenance benefit over separate kernels, a minimum meaningful prospective boot/console scope, exclusions, supported disposable VM configuration, prerequisites, an available authorized independent evidence environment, acceptance criteria and an explicit fallback condition. | OPEN; all candidate gates NOT RUN | Proceed only after decisions and permissions are recorded. HOLD if evidence, ownership, or rights are inadequate. Retain A if the maintenance benefit or shared governance cannot justify B. |
 
 ## D2 conditional prospective licensing preference (2026-12-28)
@@ -28,6 +28,12 @@ Before any actual code publication:
 - Obtain and record the actual rights-holder approvals and distinct review of provenance and scope before any publication or import. Do not treat this register as a substitute for those approvals.
 
 A standalone, fresh-code boot-to-console feasibility spike is a possible future candidate, not an approved implementation. It remains HOLD/NOT RUN until actual rights, bounded implementation scope, governance and an authorized independent disposable VM evidence environment are separately agreed. It cannot qualify either original OS or substitute for restricted verification.
+
+## D3 joint technical stewardship designation (2026-12-28)
+
+The fihOS owner nominated the Knuxzy-side owner as accountable joint technical maintainer, and the nominee explicitly accepted. Each side delegates routine engineering coordination to its respective coordinator. The current planning-document workflow requires a distinct reviewer, an explicit merge decision at the exact reviewed head/base, and verification of the actual merge.
+
+Each original project retains its ownership, source-rights approval and release authority. Material joint scope decisions remain bilateral; an actual rights grant must come from the relevant rights-holder. Neither technical maintainership nor routine delegation grants rights over either original repository, authorizes implementation, or supplies independent test evidence. Broader release stewardship and candidate implementation approval remain open; the proposed spike stays HOLD/NOT RUN.
 
 ## Next inputs
 
